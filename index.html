@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Physical Computing Fall 2025</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+<style>
+body,h1,h2,h3,h4,h5 {
+  font-family: "Poppins", sans-serif
+  }
+body {
+  font-size:16px;
+  }
+h1 { 
+  font-size:30px;
+  }
+h2 {
+  font-size:25px;
+  }
+  h3 {
+  font-size:18px;
+  }
+img {
+  width: 100%;
+  height: 100%;
+}
+.grid {
+  display: inline-grid;
+  grid-template-columns: auto auto auto auto auto;;
+}
+.w3-half img{
+  margin-bottom:-6px;
+  margin-top:16px;
+  opacity:0.8;
+  cursor:pointer
+  } */
+.w3-half img:hover{
+  opacity:1
+  }
+
+.container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 56.25%;
+    /* 16:9 Aspect Ratio (divide 9 by 16 = 0.5625) */
+}
+.responsive-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}
+</style>
+<body>
+
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-light-grey w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:200px;font-weight:bold;" id="mySidebar"><br>
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-display-topleft" style="display:none;font-size:22px"></a>
+  <div class="w3-container">
+    <h3 class="w3-padding-64"><b>IXD<br>DESN 30146<br>Fall 2025</b></h3>
+  </div>
+  <div class="w3-bar-block">
+    <a href="#Home" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a> 
+    <a href="#Module3" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Module 3</a> 
+    <a href="#Workshop1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Workshop 1</a> 
+    <a href="#Workshop2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Workshop 2</a>
+    <a href="#Activity1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Activity 1</a> 
+    <a href="#Activity2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Activity 2</a>
+    <a href="#AdditionalResearch" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Additional Research or Workshops</a>
+    <a href="#Project2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Project 2 Prototype</a> 
+  </div>
+</nav>
+
+<!-- Top menu on small screens
+<header class="w3-container w3-top w3-xlarge w3-padding">
+  <a href="javascript:void(0)" class="w3-button w3-red w3-margin-right" onclick="w3_open()">☰</a>
+  <span>Menu</span>
+</header> -->
+
+<!-- 
+  if you want to link your image to a video use one of the following alt links as an example:
+
+  alt="test1Lorem ipsum dolor sit amet, consectetur adipiscing elit test1Lorem ipsum dolor sit amet, consectetur adipiscing elit <a href='https://www.youtube.com/embed/tgbNymZ7vqY' target='_blank'><p>Project Video Link</p></a>"> 
+  alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit <div class='container'><iframe class='responsive-iframe' src='https://www.youtube.com/embed/tgbNymZ7vqY'></iframe></div>">
+
+-->
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- !PAGE CONTENT! -->
+<div class="w3-main" style="margin-left:220px;margin-right:20px">
+
+  <!-- Header -->
+  <div class="w3-container" style="margin-top:80px" id="default">
+    <h1 class="w3-jumbo" id="Home"><b>Module 3 Activity Research</b></h1>
+    <h1 class="w3-xxxlarge w3-text-blue"><b>Weekly Activity Template</b></h1>
+      <h1 class="w3-xxxlarge w3-text-blue"><b>Haniya Butt</b></h1>
+    <hr style="width:50px;border:5px solid grey" class="w3-round">
+  </div>
+  <!-- Boilerplate -->
+  <div id="Module2" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project 3</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Module 3</h2>
+    <h3>Breathing Pond Installation
+    </h3>
+  </div>
+  
+  <div id="Workshop1">
+    <h2>Workshop 1</h2>
+  
+    <div class="grid">
+  
+      <!-- body1 – image -->
+      <img src="images/Workshop1/body1.png" alt="bodystorming workshop prompt, we decided to go for an intuitive oven that alerts the user when the pan is hot and has a touchscreen and cooking modes">
+  
+      <!-- body2 – video -->
+      <iframe
+        src="https://drive.google.com/file/d/1UphtiwbR5dK4_P2vj6Dji1lFhnD3H8eg/preview"
+        allow="autoplay"
+        class="grid-video"
+        alt="first video for the concept">
+
+      </iframe>
+  
+      <!-- body3 – video -->
+      <iframe
+        src="https://drive.google.com/file/d/117V3Q29F5nB6NtBphF46q9mpKBJhQMLf/preview"
+        allow="autoplay"
+        class="grid-video"
+        alt="revising the first concept by adding more ideas to it as we go along">
+      </iframe>
+  
+      <!-- body4 – image -->
+      <img src="images/Workshop1/body4.png" alt="After feedback, we decided to come up with a new concept, this time our concept would solve an issue most of us face">
+  
+      <!-- body5 – video -->
+      <iframe
+        src="https://drive.google.com/file/d/1ZncBida4BBILe5DWrekEdJFmNiRTKRVh/preview"
+        allow="autoplay"
+        class="grid-video"
+        alt="Recording the new concept">
+      </iframe>
+  
+    </div>
+  </div>
+  
+  
+  <div id="Workshop2" class="w3-row-padding">
+    <h2>Workshop 2</h2>
+    <div class="grid">
+      <img src="images/Workshop2/wor1.jpg" style="width:100%" onclick="onClick(this)" alt="We projected the map and then traced the shape on the cardboard for reference">
+      <img src="images/Workshop2/wor2.jpg" style="width:100%" onclick="onClick(this)" alt="Cutting the pieces out">
+      <img src="images/Workshop2/wor3.jpg" style="width:100%" onclick="onClick(this)" alt="Once we tried projecting the lake into the brown cardboard, the lake appeared green. To improve that, we covered the cardboard with white paper">
+      <img src="images/Workshop2/wor4.jpg" style="width:100%" onclick="onClick(this)" alt="Project the lake and adjusting the shape of the lake in the kantenmapper so the size is just right">
+      <img src="images/Workshop2/wor5.jpg" style="width:100%" onclick="onClick(this)" alt="Positioning where we might need the lilypad">
+    </div>
+  </div>
+  
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="Activity1" >
+    <h2>Activity 1: My Research</h2>
+    <div class="grid">
+      <img src="images/Activity1/ac1.png" style="width:100%" onclick="onClick(this)" alt="Using a tutorial to start another lake effect from scratch. This effect starts with a noise operator and is connected to edge, feedEdge and Blur operators. "> 
+      <img src="images/Activity1/ac2.png" style="width:100%" onclick="onClick(this)" alt="Manipulating the strength in the Edge operator helps define the lines within the effect. ">
+      <img src="images/Activity1/ac3.png" style="width:100%" onclick="onClick(this)" alt="Connecting the lines effect to displace operator ends up in a smoother gradient">
+      <img src="images/Activity1/ac4.png" style="width:100%" onclick="onClick(this)" alt="This is where I deviate from the tutorial by overlaying an image of sea water and having the operators distort the image to create an abstract lake feel. ">
+      <img src="images/Activity1/ac5.gif" style="width:100%" onclick="onClick(this)" alt="Separate file testing out time-based colour changes in touch designer. It changes colour in 4 seconds. ">
+    </div>
+  </div>
+
+  <div id="Activity2" class="w3-row-padding">
+    <h2>Activity 2: My Research</h2>
+    <div class="grid">
+      <img src="images/Activity2/b1.png" style="width:100%" onclick="onClick(this)" alt="Making a mask on illustrator and exporting it to cut out the shape">
+      <img src="images/Activity2/b2.png" style="width:100%" onclick="onClick(this)" alt="Overlaying the lily pad using the over TOP. After this the original touch designer file and this newer one were merged, there needed to be some adjustments as I used a mask to cut out the lake shape while my partner used the kanten mapper to do that.">
+      <img src="images/Activity2/b3.png" style="width:100%" onclick="onClick(this)" alt="Making the letter ‘k’ responsive using the keyboardin function in order to trigger the lake animation for the inhale exhale. ">
+      <img src="images/Activity2/b4.png" style="width:100%" onclick="onClick(this)" alt="Making the animation using the animate TOP, using the graph to control timing of the function. ">
+      <img src="images/Activity2/b5.gif" style="width:100%" onclick="onClick(this)" alt="The plan was to export the animation to the edge operator but unfortunately this was near impossible task for the timeframe that was given. ">
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="AdditionalResearch" class="w3-row-padding">
+    <h2>Additional Research or Workshops</h2>
+    <div class="grid">
+      <img src="images/AdditionalResearch/r1.png" style="width:100%" onclick="onClick(this)" alt="Using a tutorial as a starting point this time. This allowed for step-by step learning on how other people approach touchdesigner. ">
+      <img src="images/AdditionalResearch/r2.png" style="width:100%" onclick="onClick(this)" alt="This discussion forum helped me understand the colour ramp and its limitations a bit better">
+      <img src="images/AdditionalResearch/r3.png" style="width:100%" onclick="onClick(this)" alt="I researched the Timeline because we didn’t have a formal tutorial on TouchDesigner, and I needed to understand what each timeline control actually did. Becoming familiar with the timeline helped me really understand the scope of touchdesigner. ">
+      <img src="images/AdditionalResearch/r4.png" style="width:100%" onclick="onClick(this)" alt="Animation COMP was convoluted to the point where I had to look up what each and every option did within the parameters of the operator">
+      <img src="images/AdditionalResearch/r5.png" style="width:100%" onclick="onClick(this)" alt="This video helped me understand the graph alot more and in turn I was able to sucessfully use the animation function">
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+  <!-- Boilerplate -->
+  <div id="Project2" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project 2</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+  
+    <h2>Project 3 Final Prototype</h2>
+    <p>Breathing Pond Installation Prototype</p>
+  
+    <iframe
+      src="https://drive.google.com/file/d/1ak06vzCHDP4GszAQPv_UDHdZOZFLyWLh/preview"
+      allow="autoplay"
+      style="width:100%; aspect-ratio:16 / 9; border:none;">
+    </iframe>
+  </div>
+  
+   <!-- Modal for full size images on click-->
+   <div id="modal01" class="w3-modal w3-grey" style="padding-top:0" onclick="this.style.display='none'">
+    <span class="w3-button w3-black w3-xxlarge w3-display-topright">×</span>
+    <div class="w3-modal-content w3-center w3-transparent" style ="padding:20px">
+      <img id="img01" class="w3-image">
+      <h2 id="caption"></h2>
+
+      <!-- <div id="urLink"></div> -->
+      <!-- <a id="urLink" class="container"><iframe class="responsive-iframe"></iframe></a> -->
+    <!-- </div> -->
+  </div>
+<!-- End page content -->
+</div>
+
+<!-- W3.CSS Container -->
+<div class="w3-light-grey w3-container w3-padding-32" style="margin-top:75px;padding-right:58px"><p class="w3-right">Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-opacity">w3.css</a></p></div>
+
+<script>
+
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+
+  // var captionUrl = document.getElementById("urLink");
+  // captionUrl.innerHTML = element.url;
+
+  //document.getElementById("urLink").src = element.url;
+}
+</script>
+
+</body>
+</html>
